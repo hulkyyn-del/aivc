@@ -137,7 +137,7 @@ export default function ClubWebsite() {
             </div>
             <div className="mt-6 flex items-center gap-4 rounded-2xl border border-dashed border-blue-300 p-4">
               <QrCode className="h-12 w-12 text-blue-700" />
-              <p className="text-sm text-slate-600">Add your real Google Form / Notion link here, then generate a QR code for the poster.</p>
+              <p className="text-sm text-slate-600"> For more info, contact TzuHsiang.Tseng90575-bbsz@basischina.com.</p>
             </div>
           </div>
         </div>
